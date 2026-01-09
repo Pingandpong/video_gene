@@ -1,0 +1,45 @@
+ai_dominance_transition_abstract.jpg | 12.0 | Illustrates the "2026" year and the introduction of AI.
+ai_effects_overview_infographic.jpg | 15.0 | Illustrates the "trend report" and "analysis" of AI.
+ai_dominance_shift_illustration.jpg | 19.0 | Illustrates the "AI development" and "impact on daily life".
+ai_data_control_framework_overview.jpg | 10.0 | Illustrates the "middle manager" and "20% evaporation".
+ai_agent_workflow_diagram.jpg | 14.0 | Illustrates the "Agentic AI" and "digital employee" concept.
+ai_agent_interaction_overview.jpg | 16.0 | Illustrates the "AI assistant" and "digital worker" roles.
+ai_collaborative_project_workflow.jpg | 17.0 | Illustrates the "AI agents" and "enterprise applications".
+ai_organizational_chart_integration.jpg | 13.0 | Illustrates "AI agents" integrated into existing systems like ERP and CRM.
+ai_automated_factory_environment.jpg | 18.0 | Illustrates "multi-agent orchestration" and AI teamwork.
+ai_leadership_evolution_shift.jpg | 11.0 | Illustrates the "digital employee performance management" and "AI native departments".
+ai_job_automation_representation.jpg | 11.0 | Illustrates the "AI native departments" and "digital employee" concept.
+ai_reality_integration_concept.jpg | 15.0 | Illustrates "physical AI" and its integration into the real world.
+ai_robotics_practical_usage.jpg | 17.0 | Illustrates "robots" and "physical AI" in practical use.
+self_driving_cars_growth_projection.jpg | 12.0 | Illustrates the "autonomous driving" and "robot taxi market growth".
+ai_influence_evolution_concept.jpg | 14.0 | Illustrates the "visual-language-action (VLA) model" and its capabilities.
+ai_factory_automation_advantage.jpg | 16.0 | Illustrates "factory automation" and the "autonomous manufacturing" era.
+ai_industrial_automation_worldwide.jpg | 13.0 | Illustrates "dark factories" and the global impact of industrial automation.
+ai_data_control_government_strategy.jpg | 18.0 | Illustrates the connection between "productivity" and "national security".
+ai_international_relations_balance.jpg | 12.0 | Illustrates the "strategic asset" aspect of physical AI and its impact on international relations.
+ai_influence_realignment_visual.jpg | 15.0 | Illustrates the "AI influence" and "competition" in the AI field.
+ai_lowcode_platform_risks.jpg | 17.0 | Illustrates "vibe coding" and its potential risks.
+ai_lowcode_platform_security.jpg | 13.0 | Illustrates "no-code AI development tools" and their usage.
+ai_security_vulnerability_example.jpg | 19.0 | Illustrates "security vulnerabilities" in AI-generated code.
+ai_vulnerability_assessment_chart.jpg | 11.0 | Illustrates the "slopsquatting" attack and its impact on security.
+ai_content_authenticity_checks.jpg | 14.0 | Illustrates the importance of "AI security agents" and "digital provenance".
+ai_data_control_core_principles.jpg | 16.0 | Illustrates the "digital provenance" and the need for verification.
+ai_energy_consumption_metrics.jpg | 12.0 | Illustrates the "energy consumption" and "power requirements" of AI systems.
+ai_datacenter_power_consumption.jpg | 18.0 | Illustrates the "data center power consumption" and its scale.
+ai_datacenter_energy_intensity.jpg | 10.0 | Illustrates the "green data centers" and "low-power semiconductors".
+ai_data_control_international_relations.jpg | 13.0 | Illustrates the "sovereign AI" concept and its strategic importance.
+ai_data_control_factors.jpg | 17.0 | Illustrates the "four pillars" of AI sovereignty.
+ai_data_control_financial_gain.jpg | 11.0 | Illustrates "managed interdependence" as a strategy for AI sovereignty.
+ai_influence_restructuring_graphic.png | 15.0 | Illustrates the "AI infrastructure" as a national security asset.
+ai_driven_search_economy.jpg | 19.0 | Illustrates the "answer economy" and the shift from traditional search.
+ai_search_paradigm_timeline.jpg | 12.0 | Illustrates the "search paradigm" and its evolution.
+ai_search_transformation_overview.jpg | 14.0 | Illustrates the "answer economy" and its impact on content creators.
+ai_generated_content_impact.jpg | 16.0 | Illustrates the "content big bang" and the mixing of real and fake information.
+ai_data_validation_process.jpg | 13.0 | Illustrates the need for "truth verification" and "digital IDs".
+ai_logistics_automation_system.jpg | 18.0 | Illustrates "digital watermarks" and the verification of information sources.
+ai_global_influence_race.jpg | 12.0 | Illustrates the "reorganization" of how we work and obtain information.
+ai_ethics_business_power.jpg | 15.0 | Illustrates the questions about "control" and "management" of autonomous AI.
+ai_employee_role_evolution.jpg | 17.4 | Illustrates the "digital employees" and the changing roles in the workforce.
+ai_employment_displacement_analysis.jpg | 10.0 | Illustrates the potential "displacement" and "evolution" of job roles due to AI.
+ai_global_influence_race.jpg | 15.0 | Illustrates the question of whether AI will strengthen national sovereignty or transfer digital sovereignty to tech companies.
+ai_dominance_transition_abstract.jpg | 13.0 | Illustrates the "future of power" and the need to consider where true power will reside in 2026.

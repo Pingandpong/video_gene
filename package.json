@@ -1,0 +1,43 @@
+{
+  "name": "antigravity-gemini-director",
+  "version": "1.0.0",
+  "description": "AI-Powered Video Editor using Google Gemini 1.5 Pro for multimodal timeline generation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "render": "node render_only.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.js",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "video-editing",
+    "ai",
+    "gemini",
+    "multimodal",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5",
+    "editly": "^0.14.2",
+    "get-audio-duration": "^4.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

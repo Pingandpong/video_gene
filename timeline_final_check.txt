@@ -1,0 +1,172 @@
+﻿{
+  "timeline": [
+    {
+      "filename": "ai_rewrites_power_map.jpg",
+      "startTime": 0,
+      "duration": 37.33,
+      "description": "Illustrates the general theme of AI rewriting the map of power, fitting the intro.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_report_sources.jpg",
+      "startTime": 37.33,
+      "duration": 36.33,
+      "description": "Shows the sources of information used in the presentation, including NIA, IMD, Gartner, Forrester, Trend Micro, Ambienta, and arXiv, as mentioned in the script.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_impact_summary.jpg",
+      "startTime": 73.66,
+      "duration": 37.33,
+      "description": "Presents a summary of the key impacts of AI, including job transformation, industrial transformation, risk transformation, and sovereignty transformation.",
+      "subtitle": ""
+    },
+    {
+      "filename": "middle_management_displacement_quote.jpg",
+      "startTime": 110.99,
+      "duration": 36.33,
+      "description": "Features a quote from the Institute for Management Development (IMD) predicting middle management displacement, as mentioned in the script.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_digital_employee.jpg",
+      "startTime": 147.32,
+      "duration": 41.33,
+      "description": "Illustrates the evolution of AI to a \"Digital Employee,\" aligning with the discussion of AI agents. Mentions Gartner's prediction of 40% AI agent adoption.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_agentic_workflow.jpg",
+      "startTime": 188.65,
+      "duration": 37.33,
+      "description": "Shows a diagram of AI agents planning, executing, reporting, and learning, illustrating the nature of agentic AI.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_agent_adoption_rate.jpg",
+      "startTime": 225.98,
+      "duration": 35.33,
+      "description": "Shows a graph depicting the projected adoption rate of AI agents in enterprise applications, reaching 40% by 2026, as Gartner predicted.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_multi_agent_orchestration.jpg",
+      "startTime": 261.31,
+      "duration": 40.33,
+      "description": "Shows a diagram of AI agents collaborating on a project, illustrating multi-agent orchestration.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_team_orchestration_comparison.jpg",
+      "startTime": 301.64,
+      "duration": 38.33,
+      "description": "Compares human-centric team orchestration to AI-driven multi-agent orchestration, visualizing the change in organizational structure.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_native_department_structure.jpg",
+      "startTime": 339.97,
+      "duration": 37.33,
+      "description": "Shows diagrams illustrating the structure of AI-native departments and multi-agent orchestration.",
+      "subtitle": ""
+    },
+    {
+      "filename": "physical_ai_robotics.jpg",
+      "startTime": 377.3,
+      "duration": 39.33,
+      "description": "Features a robot in a warehouse setting, representing \"Physical AI\" and its ability to perform tasks.",
+      "subtitle": ""
+    },
+    {
+      "filename": "autonomous_robotaxi_growth.jpg",
+      "startTime": 416.63,
+      "duration": 38.33,
+      "description": "Shows a stylized image of city streets with car light trails, highlighting the growth of the autonomous robotaxi market.",
+      "subtitle": ""
+    },
+    {
+      "filename": "physical_ai_factory.jpg",
+      "startTime": 454.96,
+      "duration": 37.33,
+      "description": "Shows a factory floor with robots and automated systems, emphasizing that physical AI is a strategic asset.",
+      "subtitle": ""
+    },
+    {
+      "filename": "dark_factory_automation.jpg",
+      "startTime": 492.29,
+      "duration": 40.33,
+      "description": "Shows a world map with a graph depicting population decline and robot growth, illustrating \"Dark Factories\" and the increasing reliance on robots.",
+      "subtitle": ""
+    },
+    {
+      "filename": "vibe_coding_security_risks.jpg",
+      "startTime": 532.62,
+      "duration": 38.33,
+      "description": "Depicts a person coding with the text \"vibe coding\" above, highlighting the security risks associated with AI-generated code.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_code_vulnerability.jpg",
+      "startTime": 570.95,
+      "duration": 39.33,
+      "description": "Depicts a comparison of \"The Light\" and \"The Shadow\" in AI coding, highlighting the percentage of security vulnerabilities found in AI-generated code.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_slop_squatting_attack.jpg",
+      "startTime": 610.28,
+      "duration": 39.33,
+      "description": "Illustrates the \"Slop Squatting\" attack, where hackers exploit AI hallucinations to inject malicious code.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_energy_consumption_uk.jpg",
+      "startTime": 649.61,
+      "duration": 40.33,
+      "description": "Shows a map of the UK connected by a web of lines, equated to a data center, discussing the energy consumption of data centers.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_sovereignty_four_pillars.jpg",
+      "startTime": 689.94,
+      "duration": 39.33,
+      "description": "Shows a building with \"AI Sovereignty\" on the pediment, explaining the importance of data, compute, models, and norms.",
+      "subtitle": ""
+    },
+    {
+      "filename": "managed_interdependence_strategy.jpg",
+      "startTime": 729.27,
+      "duration": 39.33,
+      "description": "Shows a diagram illustrating the concept of \"Managed Interdependence\" as a strategy for AI development, balancing autonomy and global collaboration.",
+      "subtitle": ""
+    },
+    {
+      "filename": "search_economy_vs_answer_economy_2.jpg",
+      "startTime": 768.6,
+      "duration": 40.33,
+      "description": "Compares the \"Search Economy\" to the \"Answer Economy,\" showing a traditional search engine result page versus an AI-generated answer.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_content_flood.jpg",
+      "startTime": 808.93,
+      "duration": 38.33,
+      "description": "Shows pipes pouring into a central \"AI Answer\" pipe, illustrating the impact of AI on content creation and the potential for misinformation.",
+      "subtitle": ""
+    },
+    {
+      "filename": "information_flood_truth_verification.jpg",
+      "startTime": 847.26,
+      "duration": 39.33,
+      "description": "Compares the \"information flood\" to \"truth verification,\" showing a vortex of information and a pathway to verified truth.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_power_struggle.jpg",
+      "startTime": 886.59,
+      "duration": 41.73,
+      "description": "Features a group of hands representing different countries and tech companies reaching for an AI globe, questioning AI sovereignty.",
+      "subtitle": ""
+    }
+  ]
+}

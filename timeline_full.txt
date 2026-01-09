@@ -1,0 +1,207 @@
+﻿{
+  "timeline": [
+    {
+      "filename": "ai_leadership_adaptation.jpg",
+      "startTime": 0,
+      "duration": 30.03,
+      "description": "Shows \"10-20% of middle managers will disappear by 2026\", matching the script's opening about managers disappearing.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_agent_interaction_diagram.jpg",
+      "startTime": 30.03,
+      "duration": 31.03,
+      "description": "Shows an AI Agent interacting with various systems, illustrating the analysis of AI's impact.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_country_data_regulation.jpg",
+      "startTime": 61.06,
+      "duration": 36.03,
+      "description": "Shows a flag of Mongolia and a circuit board design, reflecting the discussion of AI and national sovereignty.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_leadership_adaptation.jpg",
+      "startTime": 97.09,
+      "duration": 29.03,
+      "description": "Shows \"10-20% of middle managers will disappear by 2026\", echoing the IMD report's warning about manager displacement.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_digital_employee_workflow.jpg",
+      "startTime": 126.12,
+      "duration": 34.03,
+      "description": "Shows a diagram comparing traditional workflows with AI agent workflows, illustrating the emergence of digital employees.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_data_management_principles.jpg",
+      "startTime": 160.15,
+      "duration": 32.03,
+      "description": "Depicts the evolution of AI from a tool to an autonomous colleague, matching the description of agentic AI.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_enterprise_software_adoption.jpg",
+      "startTime": 192.18,
+      "duration": 33.03,
+      "description": "Shows a graph depicting the adoption of AI agents in enterprise applications, matching the Gartner prediction.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_agent_interaction_diagram.jpg",
+      "startTime": 225.21,
+      "duration": 33.03,
+      "description": "Shows an AI Agent interacting with various systems like ERP and CRM, illustrating AI integration with existing software.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_collaborative_workflow_diagram.jpg",
+      "startTime": 258.24,
+      "duration": 32.03,
+      "description": "Depicts multi-agent orchestration, with AI agents collaborating on projects, matching the description of collaborative AI workflows.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_organizational_restructuring.jpg",
+      "startTime": 290.27,
+      "duration": 30.03,
+      "description": "Shows a diagram of the restructuring of organizations, illustrating organizational restructuring due to AI.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_employee_skill_evolution.jpg",
+      "startTime": 320.3,
+      "duration": 34.03,
+      "description": "Shows a diagram of the evolution of performance management, reflecting the need to manage digital employee performance.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_influence_reorganization_chart.jpg",
+      "startTime": 354.33,
+      "duration": 29.03,
+      "description": "Shows an organization chart, illustrating the reorganization of teams due to AI.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_enhanced_reality_interface.jpg",
+      "startTime": 383.36,
+      "duration": 33.03,
+      "description": "Shows digital AI and Physical AI, reflecting the introduction of physical AI.",
+      "subtitle": ""
+    },
+    {
+      "filename": "self_driving_cars_growth_projection.jpg",
+      "startTime": 416.39,
+      "duration": 31.03,
+      "description": "Shows a percentage of 91.8%, matching the NIA report's projection for the autonomous vehicle market.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_automated_production_facility.jpg",
+      "startTime": 447.42,
+      "duration": 32.03,
+      "description": "Shows the interior of a modern, automated factory, illustrating the concept of autonomous manufacturing.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_logistics_efficiency_improvement.jpg",
+      "startTime": 479.45,
+      "duration": 31.03,
+      "description": "Shows a robot in a warehouse, illustrating physical AI in logistics.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_automated_factory_worldwide.jpg",
+      "startTime": 510.48,
+      "duration": 32.03,
+      "description": "Shows a world map with robots, depicting the rise of automated factories due to labor shortages.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_datacenter_energy_expenditure.jpg",
+      "startTime": 542.51,
+      "duration": 30.03,
+      "description": "Shows a chess board with chess pieces and a brain-shaped circuit board, reflecting the link between production and national security.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_lowcode_security_measures.jpg",
+      "startTime": 572.54,
+      "duration": 33.03,
+      "description": "Shows a diagram of AI hallucination and slop squatting, illustrating low code security measures.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_lowcode_potential_risks.jpg",
+      "startTime": 605.57,
+      "duration": 32.03,
+      "description": "Shows a diagram of AI hallucination and slop squatting, illustrating low code potential risks.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_misinformation_identification.jpg",
+      "startTime": 637.6,
+      "duration": 32.03,
+      "description": "Shows a diagram of the flood of information, illustrating misinformation identification.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_data_compliance_framework.jpg",
+      "startTime": 669.63,
+      "duration": 32.03,
+      "description": "Shows a temple-like structure labeled \"AI Sovereignty\", matching the discussion of AI sovereignty.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_datacenter_energy_consumption.jpg",
+      "startTime": 701.66,
+      "duration": 34.03,
+      "description": "Shows a map of the United Kingdom next to a grid of data centers, illustrating the energy consumption of data centers.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_data_compliance_framework.jpg",
+      "startTime": 735.69,
+      "duration": 31.03,
+      "description": "Shows a temple-like structure labeled \"AI Sovereignty\", reinforcing the concept of AI sovereignty.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_driven_knowledge_extraction.jpg",
+      "startTime": 766.72,
+      "duration": 33.03,
+      "description": "Shows a diagram of the search economy versus the answer economy, illustrating the shift from search to answer.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_deepfake_consequences.jpg",
+      "startTime": 799.75,
+      "duration": 32.03,
+      "description": "Shows a pipe labeled \"AI Answer\" pouring out a mixture of clean and dirty water, illustrating the rise of misinformation.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_global_race_for_dominance.jpg",
+      "startTime": 831.78,
+      "duration": 32.03,
+      "description": "Shows hands from different countries reaching for an AI globe, reflecting the global race for AI dominance.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_influence_transformation_illustration.jpg",
+      "startTime": 863.81,
+      "duration": 33.03,
+      "description": "Shows a collage of images with the text \"2026, AI is rewriting the map of power\", illustrating the transformation of power.",
+      "subtitle": ""
+    },
+    {
+      "filename": "ai_global_power_dynamics.jpg",
+      "startTime": 896.84,
+      "duration": 31.43,
+      "description": "Shows a chessboard with chess pieces and portraits of Donald Trump and Kamala Harris, illustrating AI and global power dynamics.",
+      "subtitle": ""
+    }
+  ]
+}
